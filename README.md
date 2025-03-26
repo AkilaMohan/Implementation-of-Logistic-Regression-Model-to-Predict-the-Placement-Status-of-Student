@@ -16,9 +16,9 @@ To write a program to implement the the Logistic Regression Model to Predict the
 ## Program:
 Program to implement the the Logistic Regression Model to Predict the Placement Status of Student.
 
-Developed by: Roopak C S
+Developed by: TARANIKKA A
 
-RegisterNumber: 212223220088
+RegisterNumber: 212223220115
 
 ```python
 import pandas as pd
