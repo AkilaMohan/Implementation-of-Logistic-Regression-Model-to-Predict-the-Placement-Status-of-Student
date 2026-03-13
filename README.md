@@ -8,10 +8,10 @@ To write a program to implement the the Logistic Regression Model to Predict the
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1. Sample dataset
+2. Split into features and target
+3. Train-test split
+4. Create and train Logistic Regression model
 
 ## Program:
 ```
@@ -52,7 +52,7 @@ y = df['Placement']
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=42)
 
 # ------------------------------
-# Step 4: Feature scaling
+# Step 4: Train-test split
 # ------------------------------
 scaler = StandardScaler()
 X_train = scaler.fit_transform(X_train)
@@ -90,6 +90,10 @@ print(f"Probability of Placement: {placement_prob[0][1]:.2f}")
 
 ## Output:
 <img width="562" height="368" alt="Screenshot 2026-02-16 104227" src="https://github.com/user-attachments/assets/2aaafff0-0fa2-40dc-8bd7-178ac625dc78" />
+
+
+
+
 
 
 
